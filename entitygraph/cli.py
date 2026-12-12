@@ -398,6 +398,12 @@ def main(argv=None) -> int:
     bci.add_argument("--out", default="bci.graph.json")
     bci.add_argument("--format", choices=["summary", "json", "lines"], default="summary")
 
+    ect = sub.add_parser("ectogenesis", help="artificial womb landscape: discourse vs bench vs clinic")
+    ect.add_argument("--works", type=int, default=200, help="OpenAlex works scanned for authors")
+    ect.add_argument("--papers", type=int, default=25, help="Europe PMC bench papers")
+    ect.add_argument("--out", default="ectogenesis.graph.json")
+    ect.add_argument("--format", choices=["summary", "json", "lines"], default="summary")
+
     bm = sub.add_parser("biomed", help="target -> disease -> compound -> drug -> label graph")
     bm.add_argument("--symbol", default="EGFR", help="gene symbol, e.g. EGFR")
     bm.add_argument("--drug", help="drug name for the compound/label half, e.g. imatinib")
@@ -517,6 +523,15 @@ def main(argv=None) -> int:
                             papers=not args.no_papers, devices=not args.no_devices,
                             neurovault_search=not args.no_neurovault)
         return _finish_graph(g, args, "bci")
+
+    if args.cmd == "ectogenesis":
+        from .ectogenesis import build_ectogenesis_graph, ectogenesis_report
+        g = build_ectogenesis_graph(works=args.works, papers=args.papers)
+        if args.format == "summary":
+            g.summary_text = ectogenesis_report(g)
+        elif args.format == "lines":
+            g.summary_text = g.dumps_lines()
+        return _finish_graph(g, args, "ectogenesis")
 
     if args.cmd == "biomed":
         from .biomed import build_biomed_graph
