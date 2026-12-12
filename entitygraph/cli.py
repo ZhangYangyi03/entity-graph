@@ -398,6 +398,12 @@ def main(argv=None) -> int:
     bci.add_argument("--out", default="bci.graph.json")
     bci.add_argument("--format", choices=["summary", "json", "lines"], default="summary")
 
+    ect = sub.add_parser("ectogenesis", help="artificial womb landscape: discourse vs bench vs clinic")
+    ect.add_argument("--works", type=int, default=200, help="OpenAlex works scanned for authors")
+    ect.add_argument("--papers", type=int, default=25, help="Europe PMC bench papers")
+    ect.add_argument("--out", default="ectogenesis.graph.json")
+    ect.add_argument("--format", choices=["summary", "json", "lines"], default="summary")
+
     bm = sub.add_parser("biomed", help="target -> disease -> compound -> drug -> label graph")
     bm.add_argument("--symbol", default="EGFR", help="gene symbol, e.g. EGFR")
     bm.add_argument("--drug", help="drug name for the compound/label half, e.g. imatinib")
@@ -472,6 +478,30 @@ def main(argv=None) -> int:
     cl.add_argument("--out", default="clean/clean.graph.json")
     cl.add_argument("--format", choices=["summary", "json", "lines"], default="summary")
 
+    ask = sub.add_parser("ask", help="问这张图一句话：按国家数卫星 / 板块成分 / 实体档案 / 两点路径")
+    ask.add_argument("what", choices=["per-country", "per-operator", "banks", "board", "profile",
+                                      "path", "issuer", "media", "medium"])
+    ask.add_argument("args", nargs="*", help="board/profile/path 的参数")
+    ask.add_argument("--graph", default="clean/clean.connected.graph.json")
+    ask.add_argument("--top", type=int, default=10)
+    ask.add_argument("--format", choices=["summary", "json"], default="summary")
+
+    cn = sub.add_parser("connect", help="连岛：补上四个建造者已经写出事实、却没连的结构边")
+    cn.add_argument("--graph", default="clean/clean.graph.json", help="要连的图")
+    cn.add_argument("--out", default="", help="写回路径；空则就地覆盖 --graph")
+    cn.add_argument("--no-satellites", action="store_true", help="跳过 卫星->国家")
+    cn.add_argument("--no-operators", action="store_true", help="跳过 卫星->运营商")
+    cn.add_argument("--no-countries", action="store_true", help="跳过 国家身份归一")
+    cn.add_argument("--no-listings", action="store_true", help="跳过 A股->上市地国家")
+    cn.add_argument("--format", choices=["summary", "json"], default="summary")
+
+    md = sub.add_parser("media", help="人造子宫第四层：56 种商用人类胚胎培养基实测成分（谁在标准化、谁没有）")
+    md.add_argument("--block", default="ready_to_use",
+                    choices=["ready_to_use", "unsupplemented", "protein_supplement", "all"])
+    md.add_argument("--k", type=int, default=8, help="maximin 设计取几个样品先测")
+    md.add_argument("--out", default="media.graph.json")
+    md.add_argument("--format", choices=["summary", "json", "lines"], default="summary")
+
     ig = sub.add_parser("institutions", help="机构（ROR）与跨国临床试验（字段级证据）")
     ig.add_argument("--term", default='"brain-computer interface"')
     ig.add_argument("--out", default="institutions.graph.json")
@@ -501,6 +531,24 @@ def main(argv=None) -> int:
                             papers=not args.no_papers, devices=not args.no_devices,
                             neurovault_search=not args.no_neurovault)
         return _finish_graph(g, args, "bci")
+
+    if args.cmd == "media":
+        from .media import build_media_graph, load_rows, media_report
+        blk = None if args.block == "all" else args.block
+        rows = load_rows(block=blk)
+        g = build_media_graph(rows)
+        if args.format in ("summary", "lines"):
+            g.summary_text = media_report(rows, k=args.k)
+        return _finish_graph(g, args, "media")
+
+    if args.cmd == "ectogenesis":
+        from .ectogenesis import build_ectogenesis_graph, ectogenesis_report
+        g = build_ectogenesis_graph(works=args.works, papers=args.papers)
+        if args.format == "summary":
+            g.summary_text = ectogenesis_report(g)
+        elif args.format == "lines":
+            g.summary_text = g.dumps_lines()
+        return _finish_graph(g, args, "ectogenesis")
 
     if args.cmd == "biomed":
         from .biomed import build_biomed_graph
@@ -759,6 +807,111 @@ def main(argv=None) -> int:
                                            (n.get("error") or "")[:90]))
         size = _clean.dump_graph(g, args.out)
         print("wrote %s (%.1f MB, streamed)" % (args.out, size / 1e6))
+        return 0
+
+    if args.cmd == "ask":
+        from . import clean as _clean
+        from . import query as _q
+        g = _clean.load_graph(args.graph)
+        a = args.args or []
+        if args.what == "per-country":
+            rep = _q.satellites_by_country(g, top=args.top)
+        elif args.what == "per-operator":
+            rep = _q.satellites_by_operator(g, top=args.top)
+        elif args.what == "banks":
+            rep = _q.banks_by_state(g, top=args.top)
+        elif args.what == "board":
+            rep = _q.board_members(g, a[0] if a else "脑机接口")
+        elif args.what == "issuer":
+            rep = _q.issuer_evidence(g, a[0] if a else "脑机接口", limit=args.top)
+        elif args.what == "profile":
+            rep = _q.profile(g, a[0] if a else "")
+        elif args.what == "media":
+            from . import media as _media
+            rep = _media.media_report(k=args.top)
+            print(rep)
+            return 0
+        elif args.what == "medium":
+            from . import media as _media
+            from . import query as _q2
+            rep = _q2.medium_profile(g, a[0] if a else "", limit=args.top)
+        else:
+            rep = _q.path(g, a[0] if a else "", a[1] if len(a) > 1 else "",
+                          int(a[2]) if len(a) > 2 else 6)
+        if args.format == "json":
+            print(json.dumps(rep, ensure_ascii=False, indent=1, default=str))
+            return 0
+        if "error" in rep:
+            print(rep["error"]);
+            return 1
+        if "with_announcements" in rep:
+            print(rep["question"])
+            print("  成分 %d，有市值 %d，有公告证据 %d，合计市值 %.1f 亿"
+                  % (rep["population"], rep["with_figures"], rep["with_announcements"],
+                     rep["total_mcap_yi"]))
+            for r in rep["rows"]:
+                print("   %-14s %-7s 市值 %8s 亿 PE %8s 公告 %d 条"
+                      % (str(r["label"])[:14], r["code"], r["mcap_yi"], r["pe_ttm"],
+                         r["announcement_count"]))
+                for tx in r["announcements"]:
+                    print("        · " + str(tx)[:88])
+            print("  注：" + rep["note"])
+        elif "board" in rep:
+            print(rep["question"] + "：成分 %d，其中有市值 %d，合计 %.1f 亿"
+                  % (rep["population"], rep["with_figures"], rep["total_mcap_yi"]))
+            for lab, code, mcap, pe, flow in rep["rows"][:15]:
+                print("   %-16s %-8s 市值 %8s 亿  PE %7s  主力净流入 %s"
+                      % (str(lab)[:16], str(code), mcap, pe, flow if flow is not None else "-"))
+            print("  注：" + rep["note"])
+        elif "rows" in rep:
+            print(rep.get("question", ""))
+            print("  分母：%s 个实体，已归类 %s，未归类 %s"
+                  % (rep["population"], rep["classified"], rep["unclassified"]))
+            for row in rep["rows"]:
+                print("   " + "  ".join(str(x) for x in row))
+            for k in ("total_assets_thousand_usd", "total_mcap_yi", "note"):
+                if k in rep:
+                    print("  %s: %s" % (k, rep[k]))
+        elif rep.get("connected") is not None:
+            if not rep.get("connected"):
+                print("不连通（上限 %s 跳）：%s -> %s" % (rep["hop_limit"], rep["a"], rep["b"]))
+            else:
+                print("%d 跳：" % rep["hops"] + " -> ".join(rep["chain"]))
+        else:
+            print("[%s] %s  度数 %d" % (rep["kind"], rep["label"], rep["degree"]))
+            for grp, items in rep["groups"].items():
+                print("  %-26s %s" % (grp, ", ".join(str(x) for x in items[:8])))
+        return 0
+
+
+    if args.cmd == "connect":
+        from . import bridge as _bridge
+        from . import clean as _clean
+        g = _clean.load_graph(args.graph)
+        names = _bridge.iso_name_index(_bridge.load_iso_rows())
+        rep = _bridge.connect(g, iso_names=names,
+                              satellites=not args.no_satellites,
+                              operators=not args.no_operators,
+                              countries=not args.no_countries,
+                              listings=not args.no_listings)
+        if args.format == "json":
+            print(json.dumps(rep, ensure_ascii=False, indent=1, default=str))
+            return 0
+        b, a = rep["before"], rep["after"]
+        print("连岛前：分量 %d，最大分量 %d（%.1f%%），孤立点 %d，边 %d"
+              % (b["components"], b["largest"], b["largest_share"], b["isolated"], rep["edges_before"]))
+        for name, key in (("国家身份归一", "country_identity"), ("卫星->国家", "satellite_country"),
+                          ("卫星->运营商", "satellite_operator"), ("A股->上市地", "listed_country"), ("同代码发行人归一", "issuer_identity")):
+            if key in rep:
+                print("  %-14s %s" % (name, json.dumps(rep[key], ensure_ascii=False)))
+        print("连岛后：分量 %d，最大分量 %d（%.1f%%），孤立点 %d"
+              % (a["components"], a["largest"], a["largest_share"], a["isolated"]))
+        print("  最大分量构成 %s" % (a["top"],))
+        print("  新增边 %d（%d -> %d），密度 %.3e"
+              % (rep["edges_added"], rep["edges_before"], rep["edges_after"], rep["density_after"]))
+        out = args.out or args.graph
+        size = _clean.dump_graph(g, out)
+        print("wrote %s (%.1f MB, streamed)" % (out, size / 1e6))
         return 0
 
     if args.cmd == "banking":

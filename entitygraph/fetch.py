@@ -73,9 +73,11 @@ def get(url: str, *, ttl: float = 86400.0, timeout: float = 30.0, headers: dict 
     for attempt in range(retries + 1):
         try:
             req = urllib.request.Request(url, headers=h)
-            # SSL_CONTEXT passed as a plain arg so a test stub without `context` still works;
-            # a custom context is only needed for hosts with legacy TLS.
-            with urllib.request.urlopen(req, timeout=timeout) as r:
+            # SSL_CONTEXT must be passed explicitly: urlopen's default is Python's own
+            # 57-cert store, which rejects NIH RePORTER with a self-signed-chain error.
+            # Measured 2026-12-12: without this, POST /v2/projects/search fails and GET works;
+            # with it, both work. Test stubs therefore have to accept **kw.
+            with urllib.request.urlopen(req, timeout=timeout, context=SSL_CONTEXT) as r:
                 text = r.read().decode("utf-8", "ignore")
             break
         except urllib.error.HTTPError as e:
@@ -133,7 +135,7 @@ def post(url: str, payload: dict | list, *, ttl: float = 0.0, timeout: float = 3
     for attempt in range(retries + 1):
         try:
             req = urllib.request.Request(url, data=body, headers=h, method="POST")
-            with urllib.request.urlopen(req, timeout=timeout) as r:
+            with urllib.request.urlopen(req, timeout=timeout, context=SSL_CONTEXT) as r:
                 text = r.read().decode("utf-8", "ignore")
             break
         except urllib.error.HTTPError as e:

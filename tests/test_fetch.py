@@ -18,7 +18,7 @@ def test_cache_hit_avoids_network(monkeypatch, tmp_path):
         def __exit__(self, *a):
             return False
 
-    def fake_urlopen(req, timeout=None):
+    def fake_urlopen(req, timeout=None, **kw):
         calls["n"] += 1
         return FakeResp()
 
@@ -41,7 +41,7 @@ def test_ttl_zero_bypasses_cache(monkeypatch, tmp_path):
             return False
 
     monkeypatch.setattr(fetch.urllib.request, "urlopen",
-                        lambda req, timeout=None: (calls.__setitem__("n", calls["n"] + 1), FakeResp())[1])
+                        lambda req, timeout=None, **kw: (calls.__setitem__("n", calls["n"] + 1), FakeResp())[1])
     fetch.get("https://example.invalid/y", ttl=0)
     fetch.get("https://example.invalid/y", ttl=0)
     assert calls["n"] == 2
@@ -51,7 +51,7 @@ def test_404_is_not_retried(monkeypatch, tmp_path):
     monkeypatch.setattr(fetch, "CACHE_DIR", str(tmp_path))
     calls = {"n": 0}
 
-    def boom(req, timeout=None):
+    def boom(req, timeout=None, **kw):
         calls["n"] += 1
         raise fetch.urllib.error.HTTPError(req.full_url, 404, "nope", {}, None)
 
