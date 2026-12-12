@@ -1,0 +1,5567 @@
+{
+  "nodes": [
+    {
+      "key": "topic:ectogenesis",
+      "kind": "topic",
+      "label": "ectogenesis / artificial womb technology",
+      "attrs": {
+        "discourse_terms": [
+          "ectogenesis",
+          "artificial womb"
+        ],
+        "bench_terms": [
+          "artificial placenta",
+          "extra-uterine fetal support",
+          "umbilical cord cannulation fetus oxygenator",
+          "pumpless arteriovenous extracorporeal oxygenator fetal"
+        ]
+      },
+      "source": "operator query",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "term:ectogenesis",
+      "kind": "search_term",
+      "label": "ectogenesis",
+      "attrs": {
+        "openalex_works": 1404
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "term:artificial-womb",
+      "kind": "search_term",
+      "label": "artificial womb",
+      "attrs": {
+        "openalex_works": 29811
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial%20womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "term:artificial-placenta",
+      "kind": "search_term",
+      "label": "artificial placenta",
+      "attrs": {
+        "openalex_works": 77689
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial%20placenta",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "term:extra-uterine-fetal-support",
+      "kind": "search_term",
+      "label": "extra-uterine fetal support",
+      "attrs": {
+        "openalex_works": 25323
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=extra-uterine%20fetal%20support",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "term:umbilical-cord-cannulation-fetus-oxygenator",
+      "kind": "search_term",
+      "label": "umbilical cord cannulation fetus oxygenator",
+      "attrs": {
+        "openalex_works": 334
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=umbilical%20cord%20cannulation%20fetus%20oxygenator",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "term:pumpless-arteriovenous-extracorporeal-oxygenator-fetal",
+      "kind": "search_term",
+      "label": "pumpless arteriovenous extracorporeal oxygenator fetal",
+      "attrs": {
+        "openalex_works": 80
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=pumpless%20arteriovenous%20extracorporeal%20oxygenator%20fetal",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:university-of-london",
+      "kind": "organization",
+      "label": "University of London",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 45,
+        "_sources": [
+          "OpenAlex"
+        ]
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:university-of-manchester",
+      "kind": "organization",
+      "label": "University of Manchester",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 30
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:eindhoven-university-of-technology",
+      "kind": "organization",
+      "label": "Eindhoven University of Technology",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 27,
+        "_sources": [
+          "OpenAlex"
+        ]
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:children-s-hospital-of-philadelphia",
+      "kind": "organization",
+      "label": "Children's Hospital of Philadelphia",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 26
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:durham-university",
+      "kind": "organization",
+      "label": "Durham University",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 24,
+        "_sources": [
+          "OpenAlex"
+        ]
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:university-of-cambridge",
+      "kind": "organization",
+      "label": "University of Cambridge",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 20
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:m-xima-medisch-centrum",
+      "kind": "organization",
+      "label": "Máxima Medisch Centrum",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 20,
+        "_sources": [
+          "OpenAlex"
+        ]
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:harvard-university",
+      "kind": "organization",
+      "label": "Harvard University",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 17
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:university-of-oxford",
+      "kind": "organization",
+      "label": "University of Oxford",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 17
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:university-of-pennsylvania",
+      "kind": "organization",
+      "label": "University of Pennsylvania",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 17
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:university-of-twente",
+      "kind": "organization",
+      "label": "University of Twente",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 17,
+        "_sources": [
+          "OpenAlex"
+        ]
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:ku-leuven",
+      "kind": "organization",
+      "label": "KU Leuven",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 17
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:centre-national-de-la-recherche-scientifique",
+      "kind": "organization",
+      "label": "Centre National de la Recherche Scientifique",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 15
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:the-university-of-melbourne",
+      "kind": "organization",
+      "label": "The University of Melbourne",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 15
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:leiden-university-medical-center",
+      "kind": "organization",
+      "label": "Leiden University Medical Center",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 15,
+        "_sources": [
+          "OpenAlex"
+        ]
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:university-of-michigan",
+      "kind": "organization",
+      "label": "University of Michigan",
+      "attrs": {
+        "lens": "\"artificial placenta\"",
+        "works": 38,
+        "_sources": [
+          "OpenAlex"
+        ]
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20placenta%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:mcmaster-university",
+      "kind": "organization",
+      "label": "McMaster University",
+      "attrs": {
+        "lens": "\"artificial placenta\"",
+        "works": 28,
+        "_sources": [
+          "OpenAlex"
+        ]
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20placenta%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:michigan-medicine",
+      "kind": "organization",
+      "label": "Michigan Medicine",
+      "attrs": {
+        "lens": "\"artificial placenta\"",
+        "works": 22,
+        "_sources": [
+          "OpenAlex"
+        ]
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20placenta%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:paracelsus-medical-university",
+      "kind": "organization",
+      "label": "Paracelsus Medical University",
+      "attrs": {
+        "lens": "\"artificial placenta\"",
+        "works": 21,
+        "_sources": [
+          "OpenAlex"
+        ]
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20placenta%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:paracelsus-medizinische-privatuniversit-t",
+      "kind": "organization",
+      "label": "Paracelsus Medizinische Privatuniversität",
+      "attrs": {
+        "lens": "\"artificial placenta\"",
+        "works": 21,
+        "_sources": [
+          "OpenAlex"
+        ]
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20placenta%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:universit-tsklinikum-aachen",
+      "kind": "organization",
+      "label": "Universitätsklinikum Aachen",
+      "attrs": {
+        "lens": "\"artificial placenta\"",
+        "works": 20,
+        "_sources": [
+          "OpenAlex"
+        ]
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20placenta%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:rwth-aachen-university",
+      "kind": "organization",
+      "label": "RWTH Aachen University",
+      "attrs": {
+        "lens": "\"artificial placenta\"",
+        "works": 18,
+        "_sources": [
+          "OpenAlex"
+        ]
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20placenta%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:tohoku-university-hospital",
+      "kind": "organization",
+      "label": "Tohoku University Hospital",
+      "attrs": {
+        "lens": "\"artificial placenta\"",
+        "works": 16,
+        "_sources": [
+          "OpenAlex"
+        ]
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20placenta%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:university-of-toronto",
+      "kind": "organization",
+      "label": "University of Toronto",
+      "attrs": {
+        "lens": "\"artificial placenta\"",
+        "works": 15,
+        "_sources": [
+          "OpenAlex"
+        ]
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20placenta%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:national-university-of-singapore",
+      "kind": "organization",
+      "label": "National University of Singapore",
+      "attrs": {
+        "lens": "oxygenator AND \"artificial placenta\"",
+        "works": 10
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=oxygenator%20AND%20%22artificial%20placenta%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:maastricht-university-medical-centre",
+      "kind": "organization",
+      "label": "Maastricht University Medical Centre",
+      "attrs": {
+        "lens": "oxygenator AND \"artificial placenta\"",
+        "works": 10
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=oxygenator%20AND%20%22artificial%20placenta%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "org:the-university-of-western-australia",
+      "kind": "organization",
+      "label": "The University of Western Australia",
+      "attrs": {
+        "lens": "oxygenator AND \"artificial placenta\"",
+        "works": 9
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=oxygenator%20AND%20%22artificial%20placenta%22&group_by=authorships.institutions.lineage",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:united-kingdom",
+      "kind": "country",
+      "label": "United Kingdom",
+      "attrs": {
+        "works": 189
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:united-states",
+      "kind": "country",
+      "label": "United States",
+      "attrs": {
+        "works": 162
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:australia",
+      "kind": "country",
+      "label": "Australia",
+      "attrs": {
+        "works": 64
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:canada",
+      "kind": "country",
+      "label": "Canada",
+      "attrs": {
+        "works": 62
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:china",
+      "kind": "country",
+      "label": "China",
+      "attrs": {
+        "works": 59
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:spain",
+      "kind": "country",
+      "label": "Spain",
+      "attrs": {
+        "works": 58
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:italy",
+      "kind": "country",
+      "label": "Italy",
+      "attrs": {
+        "works": 51
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:netherlands",
+      "kind": "country",
+      "label": "Netherlands",
+      "attrs": {
+        "works": 40
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:germany",
+      "kind": "country",
+      "label": "Germany",
+      "attrs": {
+        "works": 30
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:india",
+      "kind": "country",
+      "label": "India",
+      "attrs": {
+        "works": 30
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:belgium",
+      "kind": "country",
+      "label": "Belgium",
+      "attrs": {
+        "works": 26
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:norway",
+      "kind": "country",
+      "label": "Norway",
+      "attrs": {
+        "works": 22
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:france",
+      "kind": "country",
+      "label": "France",
+      "attrs": {
+        "works": 19
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:poland",
+      "kind": "country",
+      "label": "Poland",
+      "attrs": {
+        "works": 19
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:sweden",
+      "kind": "country",
+      "label": "Sweden",
+      "attrs": {
+        "works": 19
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:turkey",
+      "kind": "country",
+      "label": "Turkey",
+      "attrs": {
+        "works": 17
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:brazil",
+      "kind": "country",
+      "label": "Brazil",
+      "attrs": {
+        "works": 15
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:peru",
+      "kind": "country",
+      "label": "Peru",
+      "attrs": {
+        "works": 14
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:israel",
+      "kind": "country",
+      "label": "Israel",
+      "attrs": {
+        "works": 13
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:switzerland",
+      "kind": "country",
+      "label": "Switzerland",
+      "attrs": {
+        "works": 12
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:denmark",
+      "kind": "country",
+      "label": "Denmark",
+      "attrs": {
+        "works": 12
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:colombia",
+      "kind": "country",
+      "label": "Colombia",
+      "attrs": {
+        "works": 10
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:finland",
+      "kind": "country",
+      "label": "Finland",
+      "attrs": {
+        "works": 10
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:japan",
+      "kind": "country",
+      "label": "Japan",
+      "attrs": {
+        "works": 10
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "country:new-zealand",
+      "kind": "country",
+      "label": "New Zealand",
+      "attrs": {
+        "works": 10
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis&group_by=authorships.countries",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:elizabeth-chloe-romanis",
+      "kind": "person",
+      "label": "Elizabeth Chloe Romanis",
+      "attrs": {
+        "works": 9
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:felix-rafael-de-bie",
+      "kind": "person",
+      "label": "Felix Rafael De Bie",
+      "attrs": {
+        "works": 9
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:claire-horn",
+      "kind": "person",
+      "label": "Claire Horn",
+      "attrs": {
+        "works": 9
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:ryan-m-antiel",
+      "kind": "person",
+      "label": "Ryan M. Antiel",
+      "attrs": {
+        "works": 9
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:alan-w-flake",
+      "kind": "person",
+      "label": "Alan W. Flake",
+      "attrs": {
+        "works": 6
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:frida-simonstein",
+      "kind": "person",
+      "label": "Frida Simonstein",
+      "attrs": {
+        "works": 6
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:hannah-johnston",
+      "kind": "person",
+      "label": "Hannah Johnston",
+      "attrs": {
+        "works": 6
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:christopher-kaczor",
+      "kind": "person",
+      "label": "Christopher Kaczor",
+      "attrs": {
+        "works": 5
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:sharla-m-rent",
+      "kind": "person",
+      "label": "Sharla M. Rent",
+      "attrs": {
+        "works": 5
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:alice-cavolo",
+      "kind": "person",
+      "label": "Alice Cavolo",
+      "attrs": {
+        "works": 4
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:emily-anne-partridge",
+      "kind": "person",
+      "label": "Emily Anne Partridge",
+      "attrs": {
+        "works": 3
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:nicholas-colgrove",
+      "kind": "person",
+      "label": "Nicholas Colgrove",
+      "attrs": {
+        "works": 3
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:swan-guid-oei",
+      "kind": "person",
+      "label": "Swan Guid Oei",
+      "attrs": {
+        "works": 3
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:evie-shoshannah-kendal",
+      "kind": "person",
+      "label": "Evie Shoshannah Kendal",
+      "attrs": {
+        "works": 3
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:george-b-mychaliska",
+      "kind": "person",
+      "label": "George B. Mychaliska",
+      "attrs": {
+        "works": 3
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:jennifer-paul",
+      "kind": "person",
+      "label": "Jennifer Paul",
+      "attrs": {
+        "works": 3
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:elliott-mark-weiss",
+      "kind": "person",
+      "label": "Elliott Mark Weiss",
+      "attrs": {
+        "works": 3
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:joseph-t-church",
+      "kind": "person",
+      "label": "Joseph T. Church",
+      "attrs": {
+        "works": 3
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:fath-elrahman-elrasheed",
+      "kind": "person",
+      "label": "Fath Elrahman Elrasheed",
+      "attrs": {
+        "works": 3
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:marcus-g-davey",
+      "kind": "person",
+      "label": "Marcus G. Davey",
+      "attrs": {
+        "works": 2
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:43118062",
+      "kind": "publication",
+      "label": "A High Aspect Ratio Microfluidic Silicon Membrane Oxygenator Prototype for Artificial Placenta Applications.",
+      "attrs": {
+        "year": "2026",
+        "journal": "ASAIO journal (American Society for Artificial Internal Organs : 1992)",
+        "authors": [
+          "Kading JC",
+          "Higgins NC",
+          "Zagorov AS",
+          "Li CI",
+          "Chui BW",
+          "Roy S"
+        ],
+        "doi": "10.1097/mat.0000000000002913",
+        "cited": 0
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/43118062",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:kading-jc",
+      "kind": "person",
+      "label": "Kading JC",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:higgins-nc",
+      "kind": "person",
+      "label": "Higgins NC",
+      "attrs": {
+        "_sources": [
+          "Europe PMC"
+        ]
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:zagorov-as",
+      "kind": "person",
+      "label": "Zagorov AS",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:42835456",
+      "kind": "publication",
+      "label": "Enabling artificial placenta cannulation: mechanisms of postnatal umbilical vessel closure and strategies to prolong patency.",
+      "attrs": {
+        "year": "2026",
+        "journal": "Frontiers in physiology",
+        "authors": [
+          "Römer NB",
+          "Haalstra S",
+          "van Galen DJM",
+          "Ophelders DRMG",
+          "Weiss GA",
+          "Däbritz J"
+        ],
+        "doi": "10.3389/fphys.2026.1928360",
+        "cited": 0
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/42835456",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:r-mer-nb",
+      "kind": "person",
+      "label": "Römer NB",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:haalstra-s",
+      "kind": "person",
+      "label": "Haalstra S",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:van-galen-djm",
+      "kind": "person",
+      "label": "van Galen DJM",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:41030286",
+      "kind": "publication",
+      "label": "A silicon membrane microfluidic oxygenator for use as an artificial placenta with minimal anticoagulation.",
+      "attrs": {
+        "year": "2025",
+        "journal": "Bioengineering & translational medicine",
+        "authors": [
+          "Blauvelt DG",
+          "Higgins NC",
+          "Hesek A",
+          "De BN",
+          "Wright N",
+          "Nithianandam P"
+        ],
+        "doi": "10.1002/btm2.70037",
+        "cited": 4
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/41030286",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:blauvelt-dg",
+      "kind": "person",
+      "label": "Blauvelt DG",
+      "attrs": {
+        "_sources": [
+          "Europe PMC"
+        ]
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:hesek-a",
+      "kind": "person",
+      "label": "Hesek A",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:41194980",
+      "kind": "publication",
+      "label": "Reperfused human umbilical cords as an &lt;i&gt;ex vivo&lt;/i&gt; model for ECMO cannulation in artificial placenta technology.",
+      "attrs": {
+        "year": "2025",
+        "journal": "Frontiers in bioengineering and biotechnology",
+        "authors": [
+          "Hoyos Banchon C",
+          "Heyer J",
+          "van Haren JS",
+          "Orlikowsky T",
+          "Steinseifer U",
+          "Jansen SV"
+        ],
+        "doi": "10.3389/fbioe.2025.1663442",
+        "cited": 2
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/41194980",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:hoyos-banchon-c",
+      "kind": "person",
+      "label": "Hoyos Banchon C",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:heyer-j",
+      "kind": "person",
+      "label": "Heyer J",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:van-haren-js",
+      "kind": "person",
+      "label": "van Haren JS",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:38519444",
+      "kind": "publication",
+      "label": "The role of fetal hemoglobin in the artificial placenta: A premature ovine model.",
+      "attrs": {
+        "year": "2025",
+        "journal": "Perfusion",
+        "authors": [
+          "Spencer BL",
+          "Fallon BP",
+          "McLeod JS",
+          "Cornell M",
+          "Perrone EE",
+          "Manthei DM"
+        ],
+        "doi": "10.1177/02676591241240725",
+        "cited": 1
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/38519444",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:spencer-bl",
+      "kind": "person",
+      "label": "Spencer BL",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:fallon-bp",
+      "kind": "person",
+      "label": "Fallon BP",
+      "attrs": {
+        "_sources": [
+          "Europe PMC"
+        ]
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:mcleod-js",
+      "kind": "person",
+      "label": "McLeod JS",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:39066561",
+      "kind": "publication",
+      "label": "Management of fetal hemoglobin and risk of oxygen toxicity in the pump driven venovenous artificial placenta.",
+      "attrs": {
+        "year": "2025",
+        "journal": "Perfusion",
+        "authors": [
+          "Jonas RA"
+        ],
+        "doi": "10.1177/02676591241268368",
+        "cited": 0
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/39066561",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:jonas-ra",
+      "kind": "person",
+      "label": "Jonas RA",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:37021764",
+      "kind": "publication",
+      "label": "Acute fetal cardiovascular adaptation to artificial placenta in sheep model.",
+      "attrs": {
+        "year": "2023",
+        "journal": "Ultrasound in obstetrics & gynecology : the official journal of the International Society of Ultrasound in Obstetrics and Gynecology",
+        "authors": [
+          "Sanchez-Martinez S",
+          "Randanne PC",
+          "Hawkins-Villarreal A",
+          "Rezaei K",
+          "Fucho R",
+          "Bobillo-Perez S"
+        ],
+        "doi": "10.1002/uog.26215",
+        "cited": 4
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/37021764",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:sanchez-martinez-s",
+      "kind": "person",
+      "label": "Sanchez-Martinez S",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:randanne-pc",
+      "kind": "person",
+      "label": "Randanne PC",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:hawkins-villarreal-a",
+      "kind": "person",
+      "label": "Hawkins-Villarreal A",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:38112063",
+      "kind": "publication",
+      "label": "The alterations of cardiac function during venovenous artificial placenta support in fetal goats.",
+      "attrs": {
+        "year": "2024",
+        "journal": "The International journal of artificial organs",
+        "authors": [
+          "Li G",
+          "Li M",
+          "Teng Y",
+          "Zhang L",
+          "Pang C",
+          "Tan J"
+        ],
+        "doi": "10.1177/03913988231215905",
+        "cited": 0
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/38112063",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:li-g",
+      "kind": "person",
+      "label": "Li G",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:li-m",
+      "kind": "person",
+      "label": "Li M",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:teng-y",
+      "kind": "person",
+      "label": "Teng Y",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:PPR535830",
+      "kind": "publication",
+      "label": "A Rigid Parallel-Plate Artificial Placenta Oxygenator with a Hemocompatible Blood Flow Path",
+      "attrs": {
+        "year": "2022",
+        "journal": "",
+        "authors": [
+          "Blauvelt DG",
+          "Higgins NC",
+          "De B",
+          "Goodin MS",
+          "Wright N",
+          "Blaha C"
+        ],
+        "doi": "10.1101/2022.08.23.505025",
+        "cited": 1
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/PPR535830",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:de-b",
+      "kind": "person",
+      "label": "De B",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:32979857",
+      "kind": "publication",
+      "label": "Advances in extracorporeal membrane oxygenator design for artificial placenta technology.",
+      "attrs": {
+        "year": "2021",
+        "journal": "Artificial organs",
+        "authors": [
+          "Blauvelt DG",
+          "Abada EN",
+          "Oishi P",
+          "Roy S"
+        ],
+        "doi": "10.1111/aor.13827",
+        "cited": 11
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/32979857",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:abada-en",
+      "kind": "person",
+      "label": "Abada EN",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:oishi-p",
+      "kind": "person",
+      "label": "Oishi P",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:37087539",
+      "kind": "publication",
+      "label": "Extracorporeal life support without systemic anticoagulation: a nitric oxide-based non-thrombogenic circuit for the artificial placenta in an ovine model.",
+      "attrs": {
+        "year": "2024",
+        "journal": "Pediatric research",
+        "authors": [
+          "Fallon BP",
+          "Lautner-Csorba O",
+          "Major TC",
+          "Lautner G",
+          "Harvey SL",
+          "Langley MW"
+        ],
+        "doi": "10.1038/s41390-023-02605-2",
+        "cited": 19
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/37087539",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:lautner-csorba-o",
+      "kind": "person",
+      "label": "Lautner-Csorba O",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:major-tc",
+      "kind": "person",
+      "label": "Major TC",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:33650787",
+      "kind": "publication",
+      "label": "Achieving sustained extrauterine life: Challenges of an artificial placenta in fetal pigs as a model of the preterm human fetus.",
+      "attrs": {
+        "year": "2021",
+        "journal": "Physiological reports",
+        "authors": [
+          "Charest-Pekeski AJ",
+          "Sheta A",
+          "Taniguchi L",
+          "McVey MJ",
+          "Floh A",
+          "Sun L"
+        ],
+        "doi": "10.14814/phy2.14742",
+        "cited": 24
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/33650787",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:charest-pekeski-aj",
+      "kind": "person",
+      "label": "Charest-Pekeski AJ",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:sheta-a",
+      "kind": "person",
+      "label": "Sheta A",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:taniguchi-l",
+      "kind": "person",
+      "label": "Taniguchi L",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:29960740",
+      "kind": "publication",
+      "label": "The artificial placenta: Continued lung development during extracorporeal support in a preterm lamb model.",
+      "attrs": {
+        "year": "2018",
+        "journal": "Journal of pediatric surgery",
+        "authors": [
+          "Church JT",
+          "Coughlin MA",
+          "Perkins EM",
+          "Hoffman HR",
+          "Barks JD",
+          "Rabah R"
+        ],
+        "doi": "10.1016/j.jpedsurg.2018.06.001",
+        "cited": 38
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/29960740",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:church-jt",
+      "kind": "person",
+      "label": "Church JT",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:coughlin-ma",
+      "kind": "person",
+      "label": "Coughlin MA",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:perkins-em",
+      "kind": "person",
+      "label": "Perkins EM",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:30867861",
+      "kind": "publication",
+      "label": "An artificial placenta type microfluidic blood oxygenator with double-sided gas transfer microchannels and its integration as a neonatal lung assist device.",
+      "attrs": {
+        "year": "2018",
+        "journal": "Biomicrofluidics",
+        "authors": [
+          "Dabaghi M",
+          "Fusch G",
+          "Saraei N",
+          "Rochow N",
+          "Brash JL",
+          "Fusch C"
+        ],
+        "doi": "10.1063/1.5034791",
+        "cited": 33
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/30867861",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:dabaghi-m",
+      "kind": "person",
+      "label": "Dabaghi M",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:fusch-g",
+      "kind": "person",
+      "label": "Fusch G",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:saraei-n",
+      "kind": "person",
+      "label": "Saraei N",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:26644374",
+      "kind": "publication",
+      "label": "A Parallelized Pumpless Artificial Placenta System Significantly Prolonged Survival Time in a Preterm Lamb Model.",
+      "attrs": {
+        "year": "2016",
+        "journal": "Artificial organs",
+        "authors": [
+          "Miura Y",
+          "Matsuda T",
+          "Usuda H",
+          "Watanabe S",
+          "Kitanishi R",
+          "Saito M"
+        ],
+        "doi": "10.1111/aor.12656",
+        "cited": 36
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/26644374",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:miura-y",
+      "kind": "person",
+      "label": "Miura Y",
+      "attrs": {
+        "_sources": [
+          "Europe PMC"
+        ]
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:matsuda-t",
+      "kind": "person",
+      "label": "Matsuda T",
+      "attrs": {
+        "_sources": [
+          "Europe PMC"
+        ]
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:usuda-h",
+      "kind": "person",
+      "label": "Usuda H",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:22885413",
+      "kind": "publication",
+      "label": "Novel modification of an artificial placenta: pumpless arteriovenous extracorporeal life support in a premature lamb model.",
+      "attrs": {
+        "year": "2012",
+        "journal": "Pediatric research",
+        "authors": [
+          "Miura Y",
+          "Matsuda T",
+          "Funakubo A",
+          "Watanabe S",
+          "Kitanishi R",
+          "Saito M"
+        ],
+        "doi": "10.1038/pr.2012.108",
+        "cited": 28
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/22885413",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:funakubo-a",
+      "kind": "person",
+      "label": "Funakubo A",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:9605070",
+      "kind": "publication",
+      "label": "Artificial placenta--a need for fetal surgery?",
+      "attrs": {
+        "year": "1998",
+        "journal": "The Journal of thoracic and cardiovascular surgery",
+        "authors": [
+          "Assad RS",
+          "Hanley FL"
+        ],
+        "doi": "10.1016/s0022-5223(98)70400-3",
+        "cited": 1
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/9605070",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:assad-rs",
+      "kind": "person",
+      "label": "Assad RS",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:hanley-fl",
+      "kind": "person",
+      "label": "Hanley FL",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:7734429",
+      "kind": "publication",
+      "label": "Pumpless respiratory assistance using a membrane oxygenator as an artificial placenta: a preliminary study in newborn and preterm lambs.",
+      "attrs": {
+        "year": "1995",
+        "journal": "Journal of investigative surgery : the official journal of the Academy of Surgical Research",
+        "authors": [
+          "Awad JA",
+          "Cloutier R",
+          "Fournier L",
+          "Major D",
+          "Martin L",
+          "Masson M"
+        ],
+        "doi": "10.3109/08941939509015388",
+        "cited": 17
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/7734429",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:awad-ja",
+      "kind": "person",
+      "label": "Awad JA",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:cloutier-r",
+      "kind": "person",
+      "label": "Cloutier R",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:fournier-l",
+      "kind": "person",
+      "label": "Fournier L",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:9537554",
+      "kind": "publication",
+      "label": "Arterio-venous extracorporeal membrane oxygenation of fetal goat incubated in artificial amniotic fluid (artificial placenta): influence on lung growth and maturation.",
+      "attrs": {
+        "year": "1998",
+        "journal": "Journal of pediatric surgery",
+        "authors": [
+          "Yasufuku M",
+          "Hisano K",
+          "Sakata M",
+          "Okada M"
+        ],
+        "doi": "10.1016/s0022-3468(98)90085-9",
+        "cited": 19
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/9537554",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:yasufuku-m",
+      "kind": "person",
+      "label": "Yasufuku M",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:hisano-k",
+      "kind": "person",
+      "label": "Hisano K",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:sakata-m",
+      "kind": "person",
+      "label": "Sakata M",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "pub:5535759",
+      "kind": "publication",
+      "label": "Angiocardiography of fetal lambs on artificial placenta.",
+      "attrs": {
+        "year": "1970",
+        "journal": "Investigative radiology",
+        "authors": [
+          "Doppman JL",
+          "Zapol W",
+          "Kolobow T",
+          "Pierce J"
+        ],
+        "doi": "10.1097/00004424-197005000-00007",
+        "cited": 2
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org/article/MED/5535759",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:doppman-jl",
+      "kind": "person",
+      "label": "Doppman JL",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:zapol-w",
+      "kind": "person",
+      "label": "Zapol W",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "author:kolobow-t",
+      "kind": "person",
+      "label": "Kolobow T",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "ctgov:artificial-womb",
+      "kind": "query",
+      "label": "CT.gov \"artificial womb\"",
+      "attrs": {
+        "studies": 0
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22artificial%20womb%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "ctgov:artificial-placenta",
+      "kind": "query",
+      "label": "CT.gov \"artificial placenta\"",
+      "attrs": {
+        "studies": 0
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22artificial%20placenta%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "ctgov:ectogenesis",
+      "kind": "query",
+      "label": "CT.gov \"ectogenesis\"",
+      "attrs": {
+        "studies": 0
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22ectogenesis%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "ctgov:extra-uterine",
+      "kind": "query",
+      "label": "CT.gov \"extra-uterine\"",
+      "attrs": {
+        "studies": 35
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22extra-uterine%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT03637413",
+      "kind": "trial",
+      "label": "Effect of Hindmilk on Growth Velocity of Very Preterm Infants",
+      "attrs": {
+        "nct": "NCT03637413",
+        "status": "UNKNOWN",
+        "phase": "NA",
+        "sponsor": "Belal Alshaikh",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT03637413",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT03001089",
+      "kind": "trial",
+      "label": "Impact of the Administration of Fludrocortisone in Very Premature Infants",
+      "attrs": {
+        "nct": "NCT03001089",
+        "status": "COMPLETED",
+        "phase": "PHASE2",
+        "sponsor": "Assistance Publique - Hôpitaux de Paris",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT03001089",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT02814383",
+      "kind": "trial",
+      "label": "Prediction of Brain Injury in Premature Infants",
+      "attrs": {
+        "nct": "NCT02814383",
+        "status": "COMPLETED",
+        "phase": null,
+        "sponsor": "Baylor College of Medicine",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT02814383",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT04849234",
+      "kind": "trial",
+      "label": "Acoustic Analysis of the First Babies Crying in Delivery Room and Adaptation to Extra Uterine Life",
+      "attrs": {
+        "nct": "NCT04849234",
+        "status": "COMPLETED",
+        "phase": null,
+        "sponsor": "Centre Hospitalier Universitaire de Saint Etienne",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT04849234",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT03570866",
+      "kind": "trial",
+      "label": "PET/CT in the Management of Patients With Early Stage Endometrial Cancer",
+      "attrs": {
+        "nct": "NCT03570866",
+        "status": "UNKNOWN",
+        "phase": null,
+        "sponsor": "Università degli Studi dell'Insubria",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT03570866",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT03642171",
+      "kind": "trial",
+      "label": "Surveillance Study of the Contraceptive Intrauterine Device UT380®",
+      "attrs": {
+        "nct": "NCT03642171",
+        "status": "COMPLETED",
+        "phase": null,
+        "sponsor": "Quanta Medical",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT03642171",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT04809350",
+      "kind": "trial",
+      "label": "Human Milk Fortification With Adjustable Versus Targeted Method",
+      "attrs": {
+        "nct": "NCT04809350",
+        "status": "UNKNOWN",
+        "phase": "NA",
+        "sponsor": "University of Calgary",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT04809350",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT06731439",
+      "kind": "trial",
+      "label": "Does Starting Feeds on the First Day of Life Help Premature Infants Reach Full Volume Feeds Sooner?",
+      "attrs": {
+        "nct": "NCT06731439",
+        "status": "RECRUITING",
+        "phase": "NA",
+        "sponsor": "University of Tennessee",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT06731439",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT01261026",
+      "kind": "trial",
+      "label": "Are Serum Levels of Vascular Endothelial Growth Factor a Marker for the Early Diagnosis of Ectopic Pregnancy?",
+      "attrs": {
+        "nct": "NCT01261026",
+        "status": "COMPLETED",
+        "phase": null,
+        "sponsor": "Federal University of São Paulo",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT01261026",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT03549884",
+      "kind": "trial",
+      "label": "Delayed Cord Clamping in Infants Born by Cesarean Section",
+      "attrs": {
+        "nct": "NCT03549884",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "sponsor": "University Hospital Padova",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT03549884",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT03819309",
+      "kind": "trial",
+      "label": "Efficacy of Transvaginal Ultrasound-guided Aspiration for Treatment of Tubo-ovarian Abscess Compared With Laparoscopy",
+      "attrs": {
+        "nct": "NCT03819309",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "sponsor": "Assistance Publique - Hôpitaux de Paris",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT03819309",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT05461950",
+      "kind": "trial",
+      "label": "Intact-cord Stabilisation and Physiology-based Cord Clamping in Caesarean Sections",
+      "attrs": {
+        "nct": "NCT05461950",
+        "status": "COMPLETED",
+        "phase": null,
+        "sponsor": "Helse Møre og Romsdal HF",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT05461950",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT02577055",
+      "kind": "trial",
+      "label": "Fertility After Myomectomy Versus Uterine Artery Embolization for Symptomatic Uterine Fibroids",
+      "attrs": {
+        "nct": "NCT02577055",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "sponsor": "Assistance Publique - Hôpitaux de Paris",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT02577055",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT06354738",
+      "kind": "trial",
+      "label": "Improving Endometrial Cancer Assessment by Combining Genomic Profiling and Surgical Assessment",
+      "attrs": {
+        "nct": "NCT06354738",
+        "status": "RECRUITING",
+        "phase": "NA",
+        "sponsor": "University Hospital, Gasthuisberg",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT06354738",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT07306195",
+      "kind": "trial",
+      "label": "Comparison Between High and Low Level Para-aortic Lymphadenectomy in High and Intermediate Risk Endometrial Carcinoma",
+      "attrs": {
+        "nct": "NCT07306195",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "sponsor": "Ahmed Aouf",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT07306195",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT03775785",
+      "kind": "trial",
+      "label": "Targeted vs Standard Fortification of Breast Milk",
+      "attrs": {
+        "nct": "NCT03775785",
+        "status": "UNKNOWN",
+        "phase": "NA",
+        "sponsor": "Princess Anna Mazowiecka Hospital, Warsaw, Poland",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT03775785",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT03635944",
+      "kind": "trial",
+      "label": "Nutritional Care and Head Growth in Preterm Infants",
+      "attrs": {
+        "nct": "NCT03635944",
+        "status": "COMPLETED",
+        "phase": null,
+        "sponsor": "Hôpital de la Croix-Rousse",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT03635944",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT02606539",
+      "kind": "trial",
+      "label": "Surgery Plus Single Agent Chemotherapy Versus Primary Chemotherapy for Gestational Trophoblastic Neoplasms",
+      "attrs": {
+        "nct": "NCT02606539",
+        "status": "UNKNOWN",
+        "phase": "PHASE2",
+        "sponsor": "Maher elesawi kamel elesawi",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT02606539",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT04841070",
+      "kind": "trial",
+      "label": "NEURodevelopmental Outcome After Persistent Pulmonary Hypertension Of the Newborn",
+      "attrs": {
+        "nct": "NCT04841070",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "sponsor": "University Hospital, Toulouse",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT04841070",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT05392660",
+      "kind": "trial",
+      "label": "Upright Position During First Stage of Labour",
+      "attrs": {
+        "nct": "NCT05392660",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "sponsor": "Cairo University",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT05392660",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT01064193",
+      "kind": "trial",
+      "label": "Impact of Local Biopsy to the Endometrium Prior to Controlled Ovarian Stimulation on Clinical Pregnancy",
+      "attrs": {
+        "nct": "NCT01064193",
+        "status": "COMPLETED",
+        "phase": "PHASE3",
+        "sponsor": "University Hospital, Bordeaux",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT01064193",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT06908239",
+      "kind": "trial",
+      "label": "Milk Temperature Control and Necrotizing Enterocolitis Risk in Extremely Preterm Infants",
+      "attrs": {
+        "nct": "NCT06908239",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "NA",
+        "sponsor": "Daping Hospital and the Research Institute of Surgery of the Third Military Medical University",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT06908239",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT05809063",
+      "kind": "trial",
+      "label": "Characterization, Risk Factors and Outcome of Neonates Admitted to Neonatal Intensive Care Units (NICU) at Sohag University Hospitals",
+      "attrs": {
+        "nct": "NCT05809063",
+        "status": "UNKNOWN",
+        "phase": null,
+        "sponsor": "Sohag University",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT05809063",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT04387994",
+      "kind": "trial",
+      "label": "Determination of Circulating Placental Biomarkers Levels to Predict the Pregnancy Outcome of First Trimester After IVF.",
+      "attrs": {
+        "nct": "NCT04387994",
+        "status": "COMPLETED",
+        "phase": null,
+        "sponsor": "Instituto Valenciano de Infertilidade de Lisboa",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT04387994",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT01236599",
+      "kind": "trial",
+      "label": "Thermoregulation in the Preterm Infant",
+      "attrs": {
+        "nct": "NCT01236599",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "sponsor": "Instituto Mexicano del Seguro Social",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT01236599",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT03039049",
+      "kind": "trial",
+      "label": "GNRH Agonist Trigger and Modified Luteal Phase Adding a Bolus of GnRHa at the Time of Implantation: a RCT",
+      "attrs": {
+        "nct": "NCT03039049",
+        "status": "COMPLETED",
+        "phase": "PHASE3",
+        "sponsor": "Centre Hospitalier Universitaire Ibn Rochd",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT03039049",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT04127149",
+      "kind": "trial",
+      "label": "Evaluation of Ultra-portable Ultrasound in General Practice",
+      "attrs": {
+        "nct": "NCT04127149",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "sponsor": "Hospices Civils de Lyon",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT04127149",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT02700789",
+      "kind": "trial",
+      "label": "Pregnancies of Uncertain Location or Viability Research",
+      "attrs": {
+        "nct": "NCT02700789",
+        "status": "COMPLETED",
+        "phase": null,
+        "sponsor": "University of Nottingham",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT02700789",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT07558629",
+      "kind": "trial",
+      "label": "SH-SDU Shandong Endometriosis Reproductive Cohort",
+      "attrs": {
+        "nct": "NCT07558629",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": null,
+        "sponsor": "The Second Hospital of Shandong University",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT07558629",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT02131558",
+      "kind": "trial",
+      "label": "Indocyanine Green and Near-infrared Fluorescence Imaging to Detect Sentinel Lymph Nodes in Patients With Endometrial Cancer",
+      "attrs": {
+        "nct": "NCT02131558",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "sponsor": "Lahey Clinic",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT02131558",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT06604091",
+      "kind": "trial",
+      "label": "Cohort Profile：The Shandong Adenomyosis Cohort of Population Undergoing Reproductive Technology (SAart)",
+      "attrs": {
+        "nct": "NCT06604091",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": null,
+        "sponsor": "The Second Hospital of Shandong University",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT06604091",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT05374720",
+      "kind": "trial",
+      "label": "Analysis of the Molecular Composition of Tubal Cilia in Patients With or Without Ectopic Pregnancy",
+      "attrs": {
+        "nct": "NCT05374720",
+        "status": "TERMINATED",
+        "phase": "NA",
+        "sponsor": "Centre Hospitalier Intercommunal Creteil",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT05374720",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT03533218",
+      "kind": "trial",
+      "label": "A Novel Training Simulator for Portable Ultrasound Identification of Incorrect Newborn Endotracheal Tube Placement",
+      "attrs": {
+        "nct": "NCT03533218",
+        "status": "UNKNOWN",
+        "phase": null,
+        "sponsor": "Aga Khan University",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT03533218",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT01073033",
+      "kind": "trial",
+      "label": "Oral Supplement for Pregnant and Lactating Mothers",
+      "attrs": {
+        "nct": "NCT01073033",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "sponsor": "Société des Produits Nestlé (SPN)",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT01073033",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT01863680",
+      "kind": "trial",
+      "label": "Phase 3 Trial to Evaluate the Efficacy and Safety of COL-1620 Vaginal Progesterone Gel",
+      "attrs": {
+        "nct": "NCT01863680",
+        "status": "COMPLETED",
+        "phase": "PHASE3",
+        "sponsor": "Merck KGaA, Darmstadt, Germany",
+        "query_term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT01863680",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "ctgov:artificial-uterus",
+      "kind": "query",
+      "label": "CT.gov \"artificial uterus\"",
+      "attrs": {
+        "studies": 0
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22artificial%20uterus%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "ctgov:extend",
+      "kind": "query",
+      "label": "CT.gov \"EXTEND\"",
+      "attrs": {
+        "studies": 100
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22EXTEND%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT05951049",
+      "kind": "trial",
+      "label": "A Study of AT-02 in Subjects With Systemic Amyloidosis.",
+      "attrs": {
+        "nct": "NCT05951049",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "PHASE2",
+        "sponsor": "Attralus, Inc.",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT05951049",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT04569578",
+      "kind": "trial",
+      "label": "Increasing Children's Physical Activity by Policy (CAP)",
+      "attrs": {
+        "nct": "NCT04569578",
+        "status": "UNKNOWN",
+        "phase": "NA",
+        "sponsor": "Karolinska Institutet",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT04569578",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT05051085",
+      "kind": "trial",
+      "label": "Feasibility of the Internet-delivered Treatment \"SpilleFri\" for Patients With Pathological Gambling",
+      "attrs": {
+        "nct": "NCT05051085",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "sponsor": "Anna Westh Stenbro",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT05051085",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT05319808",
+      "kind": "trial",
+      "label": "Rehabilitation for Whiplash Associated Disorders",
+      "attrs": {
+        "nct": "NCT05319808",
+        "status": "UNKNOWN",
+        "phase": "NA",
+        "sponsor": "University of Iceland",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT05319808",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT03363425",
+      "kind": "trial",
+      "label": "Effect of Perioperative iv Dexmedetomidine vs. Lidocaine on Postoperative Pain, Analgesic Consumption and Recovery After Abdominal Gynaecological Surgery",
+      "attrs": {
+        "nct": "NCT03363425",
+        "status": "UNKNOWN",
+        "phase": "PHASE2",
+        "sponsor": "University of Athens",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT03363425",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT00668525",
+      "kind": "trial",
+      "label": "Escitalopram in Adult Patients With Major Depressive Disorder",
+      "attrs": {
+        "nct": "NCT00668525",
+        "status": "COMPLETED",
+        "phase": "PHASE3",
+        "sponsor": "Forest Laboratories",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT00668525",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT01673776",
+      "kind": "trial",
+      "label": "Multimodal Approach to Improve the Outcome of Patients With a Proximal Femoral Fracture",
+      "attrs": {
+        "nct": "NCT01673776",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "sponsor": "Technical University of Munich",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT01673776",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT01872117",
+      "kind": "trial",
+      "label": "Assessment of Temperature by Infrared Thermography and Blood Conduction Velocity by Doppler After Applying Shortwave Diathermy and Microwave - Correlations With Cardiovascular and Hemodynamic Parameters",
+      "attrs": {
+        "nct": "NCT01872117",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "sponsor": "University of Sao Paulo",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT01872117",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT04613440",
+      "kind": "trial",
+      "label": "FaCT Trial (Facilitated Cascade Testing Trial)",
+      "attrs": {
+        "nct": "NCT04613440",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "NA",
+        "sponsor": "Weill Medical College of Cornell University",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT04613440",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT00085189",
+      "kind": "trial",
+      "label": "Vaccine Therapy in Treating Patients With Stage IIC-IV Melanoma",
+      "attrs": {
+        "nct": "NCT00085189",
+        "status": "COMPLETED",
+        "phase": "PHASE2",
+        "sponsor": "University of Southern California",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT00085189",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT00484289",
+      "kind": "trial",
+      "label": "A Phase III Study of Abatacept in Japanese Subjects With Rheumatoid Arthritis",
+      "attrs": {
+        "nct": "NCT00484289",
+        "status": "COMPLETED",
+        "phase": "PHASE3",
+        "sponsor": "Bristol-Myers Squibb",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT00484289",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT04241068",
+      "kind": "trial",
+      "label": "A Study to Evaluate Safety and Tolerability of Aducanumab in Participants With Alzheimer's Disease Who Had Previously Participated in the Aducanumab Studies 221AD103, 221AD301, 221AD302 and 221AD205",
+      "attrs": {
+        "nct": "NCT04241068",
+        "status": "TERMINATED",
+        "phase": "PHASE3",
+        "sponsor": "Biogen",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT04241068",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT05194150",
+      "kind": "trial",
+      "label": "Performance of Two Intraocular Lenses With Extended Depth of Vision",
+      "attrs": {
+        "nct": "NCT05194150",
+        "status": "UNKNOWN",
+        "phase": "NA",
+        "sponsor": "Vienna Institute for Research in Ocular Surgery",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT05194150",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT04678791",
+      "kind": "trial",
+      "label": "Nimotuzumab Combined With Chemoradiotherapy Versus Chemoradiotherapy for Local Advanced Cervical Squamous Cell Carcinoma",
+      "attrs": {
+        "nct": "NCT04678791",
+        "status": "UNKNOWN",
+        "phase": "NA",
+        "sponsor": "Peking University Third Hospital",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT04678791",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT00404274",
+      "kind": "trial",
+      "label": "A Study Testing the Effect and Safety of Casopitant (GW679769) While Taking Warfarin in Healthy Human Volunteers",
+      "attrs": {
+        "nct": "NCT00404274",
+        "status": "COMPLETED",
+        "phase": "PHASE1",
+        "sponsor": "GlaxoSmithKline",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT00404274",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT01110174",
+      "kind": "trial",
+      "label": "Assessing Response to Neoadjuvant Chemotherapy With HD PET/CT, Serum Glycomic Markers and Tissue Muc-1 Isoforms",
+      "attrs": {
+        "nct": "NCT01110174",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "sponsor": "University of California, Davis",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT01110174",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT05331274",
+      "kind": "trial",
+      "label": "The Effect of Structured Pain Education on Pain and Performance Parameters in Patients With Chronic Low Back Pain",
+      "attrs": {
+        "nct": "NCT05331274",
+        "status": "UNKNOWN",
+        "phase": "NA",
+        "sponsor": "Medipol University",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT05331274",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT02911818",
+      "kind": "trial",
+      "label": "Lifestyle Modification and Liraglutide",
+      "attrs": {
+        "nct": "NCT02911818",
+        "status": "COMPLETED",
+        "phase": "PHASE4",
+        "sponsor": "University of Pennsylvania",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT02911818",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT03326518",
+      "kind": "trial",
+      "label": "A Randomized, Controlled Trial to Evaluate CT Image Quality Lumentin® 44",
+      "attrs": {
+        "nct": "NCT03326518",
+        "status": "TERMINATED",
+        "phase": "PHASE2",
+        "sponsor": "Lument AB",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT03326518",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT01705574",
+      "kind": "trial",
+      "label": "Safety and Efficacy of E/C/F/TDF Versus RTV-Boosted ATV Plus FTC/TDF in HIV-1 Infected, Antiretroviral Treatment-Naive Women",
+      "attrs": {
+        "nct": "NCT01705574",
+        "status": "COMPLETED",
+        "phase": "PHASE3",
+        "sponsor": "Gilead Sciences",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT01705574",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT07125118",
+      "kind": "trial",
+      "label": "Self-helpinterventions for Parenting Couples With Couple Distress.",
+      "attrs": {
+        "nct": "NCT07125118",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "sponsor": "University of Aarhus",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT07125118",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT03391947",
+      "kind": "trial",
+      "label": "Semilunar and Conventional Coronally Positioned Flap for the Treatment Gingival Recession",
+      "attrs": {
+        "nct": "NCT03391947",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "sponsor": "Damascus University",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT03391947",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT07333547",
+      "kind": "trial",
+      "label": "Registry Study for the Evaluation of High-risk Cardiac Patients by WILLEM AI-based ECG Platform",
+      "attrs": {
+        "nct": "NCT07333547",
+        "status": "RECRUITING",
+        "phase": null,
+        "sponsor": "Idoven 1903 S.L.",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT07333547",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT05134649",
+      "kind": "trial",
+      "label": "A Study To Assess the Safety of OnabotulinumtoxinA (BOTOX) Intramuscular Injection in Adult Participants With Platysma Prominence",
+      "attrs": {
+        "nct": "NCT05134649",
+        "status": "COMPLETED",
+        "phase": "PHASE3",
+        "sponsor": "AbbVie",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT05134649",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT05224349",
+      "kind": "trial",
+      "label": "Effectiveness and Safety of SMART [Spastic Muscle Palpation by Anatomic Landscape for BoNT-A (Botulinumtoxin-A) Injection to Reduce Muscle Tone] BoNT-A Therapy With Dysport® in Patients With Post-stroke Chronic Upper Limb Spasticity (ULS) in Real-life Setting.",
+      "attrs": {
+        "nct": "NCT05224349",
+        "status": "COMPLETED",
+        "phase": null,
+        "sponsor": "Ipsen",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT05224349",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT00299715",
+      "kind": "trial",
+      "label": "A Study to Evaluate the Efficacy and Safety of Three Fixed Doses of Extended-release Paliperidone in Subjects With Bipolar I Disorder",
+      "attrs": {
+        "nct": "NCT00299715",
+        "status": "COMPLETED",
+        "phase": "PHASE3",
+        "sponsor": "Johnson & Johnson Pharmaceutical Research & Development, L.L.C.",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT00299715",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT04531176",
+      "kind": "trial",
+      "label": "EMI-EHP Weight Management and Type 2 Diabetes Pragmatic Trial",
+      "attrs": {
+        "nct": "NCT04531176",
+        "status": "TERMINATED",
+        "phase": "PHASE4",
+        "sponsor": "The Cleveland Clinic",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT04531176",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT05778617",
+      "kind": "trial",
+      "label": "Ambroxol to Slow Progression in Parkinson Disease",
+      "attrs": {
+        "nct": "NCT05778617",
+        "status": "RECRUITING",
+        "phase": "PHASE3",
+        "sponsor": "University College, London",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT05778617",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT06547450",
+      "kind": "trial",
+      "label": "Unified Protocol for Treatment of Emotional Disorders in Brief Groups in Primary Care Services in Spain",
+      "attrs": {
+        "nct": "NCT06547450",
+        "status": "RECRUITING",
+        "phase": "NA",
+        "sponsor": "Instituto de Investigación Sanitaria Aragón",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT06547450",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT07448350",
+      "kind": "trial",
+      "label": "TENS for Restoring Somatotopic Sensory Feedback in Lower Limb Amputees and Improving Phantom Limb Perception",
+      "attrs": {
+        "nct": "NCT07448350",
+        "status": "RECRUITING",
+        "phase": "NA",
+        "sponsor": "Campus Bio-Medico University",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT07448350",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT07270991",
+      "kind": "trial",
+      "label": "Trifluridine/Tipiracil + Fruquintinib Versus Trifluridine/Tipiracil Alone for Metastatic Oeso-gastric Adenocarcinoma",
+      "attrs": {
+        "nct": "NCT07270991",
+        "status": "RECRUITING",
+        "phase": "PHASE3",
+        "sponsor": "Federation Francophone de Cancerologie Digestive",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT07270991",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT04693091",
+      "kind": "trial",
+      "label": "Feasibility of Remote Evaluation and Monitoring of Acoustic Pathophysiological Signals With External Sensor Technology",
+      "attrs": {
+        "nct": "NCT04693091",
+        "status": "UNKNOWN",
+        "phase": "NA",
+        "sponsor": "Senti Tech Ltd",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT04693091",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT05391997",
+      "kind": "trial",
+      "label": "Effects of Cervical Extension Traction With & Without Modified Cervical and Shoulder Retraction Exercises in Neck Pain",
+      "attrs": {
+        "nct": "NCT05391997",
+        "status": "UNKNOWN",
+        "phase": "NA",
+        "sponsor": "Riphah International University",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT05391997",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT00182013",
+      "kind": "trial",
+      "label": "Open-Label Comparative Study of Risperidone Versus Olanzapine Versus Quetiapine for Mania in Children and Adolescents With Bipolar I and Bipolar II Disorder",
+      "attrs": {
+        "nct": "NCT00182013",
+        "status": "COMPLETED",
+        "phase": "PHASE4",
+        "sponsor": "Massachusetts General Hospital",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT00182013",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT06138860",
+      "kind": "trial",
+      "label": "Effect of Strain Counter Strain Technique in Treatment of Lower Back Myofascial Pain Syndrome",
+      "attrs": {
+        "nct": "NCT06138860",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "sponsor": "Cairo University",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT06138860",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT07397260",
+      "kind": "trial",
+      "label": "Automatically Transmitted Home Blood Pressure and Automated Patient Feedback in Hypertension Care: the AUTO 2 Trial",
+      "attrs": {
+        "nct": "NCT07397260",
+        "status": "ENROLLING_BY_INVITATION",
+        "phase": "NA",
+        "sponsor": "Northwestern University",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT07397260",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT00621660",
+      "kind": "trial",
+      "label": "Acupuncture Versus Sham for Radiotherapy-Induced Emesis",
+      "attrs": {
+        "nct": "NCT00621660",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "sponsor": "University Hospital, Linkoeping",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT00621660",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT07138560",
+      "kind": "trial",
+      "label": "BOOST-PD A Naturalistic Study on IPX-203 for Parkinson's Disease",
+      "attrs": {
+        "nct": "NCT07138560",
+        "status": "RECRUITING",
+        "phase": "PHASE4",
+        "sponsor": "The Cleveland Clinic",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT07138560",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT06184360",
+      "kind": "trial",
+      "label": "Real-world Evaluation of BEOVU (Brolucizumab) Effectiveness and Durability for Treatment of Neovascular (Wet) Age-related Macular Degeneration (AMD)",
+      "attrs": {
+        "nct": "NCT06184360",
+        "status": "COMPLETED",
+        "phase": null,
+        "sponsor": "Novartis Pharmaceuticals",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT06184360",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nct:NCT00166660",
+      "kind": "trial",
+      "label": "Preterm Fetal Growth Restriction and Developmental Care",
+      "attrs": {
+        "nct": "NCT00166660",
+        "status": "UNKNOWN",
+        "phase": "PHASE2",
+        "sponsor": "Eunice Kennedy Shriver National Institute of Child Health and Human Development (NICHD)",
+        "query_term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT00166660",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "key": "nih:1K08HD120659-01A1",
+      "kind": "award",
+      "label": "An Anticoagulation-Free Artificial Placenta Oxygenator",
+      "attrs": {
+        "project": "1K08HD120659-01A1",
+        "year": 2026,
+        "amount": 152388,
+        "pis": [
+          "David  Blauvelt"
+        ]
+      },
+      "source": "NIH RePORTER",
+      "url": "https://reporter.nih.gov/project-details/1K08HD120659-01A1",
+      "fetched_at": "2026-12-12T13:32:23+00:00"
+    },
+    {
+      "key": "org:nemours-children-s-hospital-delaware",
+      "kind": "organization",
+      "label": "NEMOURS CHILDREN'S HOSPITAL, DELAWARE",
+      "attrs": {},
+      "source": "NIH RePORTER",
+      "url": "",
+      "fetched_at": "2026-12-12T13:32:23+00:00"
+    },
+    {
+      "key": "nih:1R21HD113527-01A1",
+      "kind": "award",
+      "label": "An Anticoagulation-Free Artificial Placenta Device",
+      "attrs": {
+        "project": "1R21HD113527-01A1",
+        "year": 2023,
+        "amount": 461780,
+        "pis": [
+          "SHUVO  ROY"
+        ]
+      },
+      "source": "NIH RePORTER",
+      "url": "https://reporter.nih.gov/project-details/1R21HD113527-01A1",
+      "fetched_at": "2026-12-12T13:32:23+00:00"
+    },
+    {
+      "key": "org:university-of-california-san-francisco",
+      "kind": "organization",
+      "label": "UNIVERSITY OF CALIFORNIA, SAN FRANCISCO",
+      "attrs": {},
+      "source": "NIH RePORTER",
+      "url": "",
+      "fetched_at": "2026-12-12T13:32:23+00:00"
+    }
+  ],
+  "edges": [
+    {
+      "src": "term:ectogenesis",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {},
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "term:artificial-womb",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {},
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial%20womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "term:artificial-placenta",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {},
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial%20placenta",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "term:extra-uterine-fetal-support",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {},
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=extra-uterine%20fetal%20support",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "term:umbilical-cord-cannulation-fetus-oxygenator",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {},
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=umbilical%20cord%20cannulation%20fetus%20oxygenator",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "term:pumpless-arteriovenous-extracorporeal-oxygenator-fetal",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {},
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=pumpless%20arteriovenous%20extracorporeal%20oxygenator%20fetal",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:university-of-london",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "\"artificial placenta\"",
+        "works": 22
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20placenta%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:university-of-manchester",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 30
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:eindhoven-university-of-technology",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "oxygenator AND \"artificial placenta\"",
+        "works": 13
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=oxygenator%20AND%20%22artificial%20placenta%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:children-s-hospital-of-philadelphia",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 26
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:durham-university",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "\"artificial placenta\"",
+        "works": 14
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20placenta%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:university-of-cambridge",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 20
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:m-xima-medisch-centrum",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "oxygenator AND \"artificial placenta\"",
+        "works": 11
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=oxygenator%20AND%20%22artificial%20placenta%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:harvard-university",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 17
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:university-of-oxford",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 17
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:university-of-pennsylvania",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 17
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:university-of-twente",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "oxygenator AND \"artificial placenta\"",
+        "works": 11
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=oxygenator%20AND%20%22artificial%20placenta%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:ku-leuven",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 17
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:centre-national-de-la-recherche-scientifique",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 15
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:the-university-of-melbourne",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "\"artificial womb\"",
+        "works": 15
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20womb%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:leiden-university-medical-center",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "\"artificial placenta\"",
+        "works": 17
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=%22artificial%20placenta%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:university-of-michigan",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "oxygenator AND \"artificial placenta\"",
+        "works": 22
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=oxygenator%20AND%20%22artificial%20placenta%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:mcmaster-university",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "oxygenator AND \"artificial placenta\"",
+        "works": 26
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=oxygenator%20AND%20%22artificial%20placenta%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:michigan-medicine",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "oxygenator AND \"artificial placenta\"",
+        "works": 12
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=oxygenator%20AND%20%22artificial%20placenta%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:paracelsus-medical-university",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "oxygenator AND \"artificial placenta\"",
+        "works": 18
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=oxygenator%20AND%20%22artificial%20placenta%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:paracelsus-medizinische-privatuniversit-t",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "oxygenator AND \"artificial placenta\"",
+        "works": 18
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=oxygenator%20AND%20%22artificial%20placenta%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:universit-tsklinikum-aachen",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "oxygenator AND \"artificial placenta\"",
+        "works": 19
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=oxygenator%20AND%20%22artificial%20placenta%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:rwth-aachen-university",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "oxygenator AND \"artificial placenta\"",
+        "works": 17
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=oxygenator%20AND%20%22artificial%20placenta%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:tohoku-university-hospital",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "oxygenator AND \"artificial placenta\"",
+        "works": 10
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=oxygenator%20AND%20%22artificial%20placenta%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:university-of-toronto",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "oxygenator AND \"artificial placenta\"",
+        "works": 13
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=oxygenator%20AND%20%22artificial%20placenta%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:national-university-of-singapore",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "oxygenator AND \"artificial placenta\"",
+        "works": 10
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=oxygenator%20AND%20%22artificial%20placenta%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:maastricht-university-medical-centre",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "oxygenator AND \"artificial placenta\"",
+        "works": 10
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=oxygenator%20AND%20%22artificial%20placenta%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "org:the-university-of-western-australia",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "lens": "oxygenator AND \"artificial placenta\"",
+        "works": 9
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=oxygenator%20AND%20%22artificial%20placenta%22",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:united-kingdom",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 189
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:united-states",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 162
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:australia",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 64
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:canada",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 62
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:china",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 59
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:spain",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 58
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:italy",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 51
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:netherlands",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 40
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:germany",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 30
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:india",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 30
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:belgium",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 26
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:norway",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 22
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:france",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 19
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:poland",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 19
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:sweden",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 19
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:turkey",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 17
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:brazil",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 15
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:peru",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 14
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:israel",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 13
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:switzerland",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 12
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:denmark",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 12
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:colombia",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 10
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:finland",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 10
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:japan",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 10
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "country:new-zealand",
+      "dst": "topic:ectogenesis",
+      "rel": "researches",
+      "attrs": {
+        "works": 10
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=ectogenesis",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:elizabeth-chloe-romanis",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 9
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:felix-rafael-de-bie",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 9
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:claire-horn",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 9
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:ryan-m-antiel",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 9
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:alan-w-flake",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 6
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:frida-simonstein",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 6
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:hannah-johnston",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 6
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:christopher-kaczor",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 5
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:sharla-m-rent",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 5
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:alice-cavolo",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 4
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:emily-anne-partridge",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 3
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:nicholas-colgrove",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 3
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:swan-guid-oei",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 3
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:evie-shoshannah-kendal",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 3
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:george-b-mychaliska",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 3
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:jennifer-paul",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 3
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:elliott-mark-weiss",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 3
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:joseph-t-church",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 3
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:fath-elrahman-elrasheed",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 3
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:marcus-g-davey",
+      "dst": "topic:ectogenesis",
+      "rel": "writes_on",
+      "attrs": {
+        "works": 2
+      },
+      "source": "OpenAlex",
+      "url": "https://api.openalex.org/works?search=artificial+womb",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:43118062",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:kading-jc",
+      "dst": "pub:43118062",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:higgins-nc",
+      "dst": "pub:43118062",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:zagorov-as",
+      "dst": "pub:43118062",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:42835456",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:r-mer-nb",
+      "dst": "pub:42835456",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:haalstra-s",
+      "dst": "pub:42835456",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:van-galen-djm",
+      "dst": "pub:42835456",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:41030286",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:blauvelt-dg",
+      "dst": "pub:41030286",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:higgins-nc",
+      "dst": "pub:41030286",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:hesek-a",
+      "dst": "pub:41030286",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:41194980",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:hoyos-banchon-c",
+      "dst": "pub:41194980",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:heyer-j",
+      "dst": "pub:41194980",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:van-haren-js",
+      "dst": "pub:41194980",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:38519444",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:spencer-bl",
+      "dst": "pub:38519444",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:fallon-bp",
+      "dst": "pub:38519444",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:mcleod-js",
+      "dst": "pub:38519444",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:39066561",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:jonas-ra",
+      "dst": "pub:39066561",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:37021764",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:sanchez-martinez-s",
+      "dst": "pub:37021764",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:randanne-pc",
+      "dst": "pub:37021764",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:hawkins-villarreal-a",
+      "dst": "pub:37021764",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:38112063",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:li-g",
+      "dst": "pub:38112063",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:li-m",
+      "dst": "pub:38112063",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:teng-y",
+      "dst": "pub:38112063",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:PPR535830",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:blauvelt-dg",
+      "dst": "pub:PPR535830",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:higgins-nc",
+      "dst": "pub:PPR535830",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:de-b",
+      "dst": "pub:PPR535830",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:32979857",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:blauvelt-dg",
+      "dst": "pub:32979857",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:abada-en",
+      "dst": "pub:32979857",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:oishi-p",
+      "dst": "pub:32979857",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:37087539",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:fallon-bp",
+      "dst": "pub:37087539",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:lautner-csorba-o",
+      "dst": "pub:37087539",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:major-tc",
+      "dst": "pub:37087539",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:33650787",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:charest-pekeski-aj",
+      "dst": "pub:33650787",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:sheta-a",
+      "dst": "pub:33650787",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:taniguchi-l",
+      "dst": "pub:33650787",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:29960740",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:church-jt",
+      "dst": "pub:29960740",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:coughlin-ma",
+      "dst": "pub:29960740",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:perkins-em",
+      "dst": "pub:29960740",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:30867861",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:dabaghi-m",
+      "dst": "pub:30867861",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:fusch-g",
+      "dst": "pub:30867861",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:saraei-n",
+      "dst": "pub:30867861",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:26644374",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:miura-y",
+      "dst": "pub:26644374",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:matsuda-t",
+      "dst": "pub:26644374",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:usuda-h",
+      "dst": "pub:26644374",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:22885413",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:miura-y",
+      "dst": "pub:22885413",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:matsuda-t",
+      "dst": "pub:22885413",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:funakubo-a",
+      "dst": "pub:22885413",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:9605070",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:assad-rs",
+      "dst": "pub:9605070",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:hanley-fl",
+      "dst": "pub:9605070",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:7734429",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:awad-ja",
+      "dst": "pub:7734429",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:cloutier-r",
+      "dst": "pub:7734429",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:fournier-l",
+      "dst": "pub:7734429",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:9537554",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:yasufuku-m",
+      "dst": "pub:9537554",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:hisano-k",
+      "dst": "pub:9537554",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:sakata-m",
+      "dst": "pub:9537554",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "pub:5535759",
+      "dst": "topic:ectogenesis",
+      "rel": "relevant_to",
+      "attrs": {
+        "namespace": "bench"
+      },
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:doppman-jl",
+      "dst": "pub:5535759",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:zapol-w",
+      "dst": "pub:5535759",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "author:kolobow-t",
+      "dst": "pub:5535759",
+      "rel": "authored",
+      "attrs": {},
+      "source": "Europe PMC",
+      "url": "https://europepmc.org",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT03637413",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT03001089",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT02814383",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT04849234",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT03570866",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT03642171",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT04809350",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT06731439",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT01261026",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT03549884",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT03819309",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT05461950",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT02577055",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT06354738",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT07306195",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT03775785",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT03635944",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT02606539",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT04841070",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT05392660",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT01064193",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT06908239",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT05809063",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT04387994",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT01236599",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT03039049",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT04127149",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT02700789",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT07558629",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT02131558",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT06604091",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT05374720",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT03533218",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT01073033",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT01863680",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "extra-uterine"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT05951049",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT04569578",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT05051085",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT05319808",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT03363425",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT00668525",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT01673776",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT01872117",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT04613440",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT00085189",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT00484289",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT04241068",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT05194150",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT04678791",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT00404274",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT01110174",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT05331274",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT02911818",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT03326518",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT01705574",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT07125118",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT03391947",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT07333547",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT05134649",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT05224349",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT00299715",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT04531176",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT05778617",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT06547450",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT07448350",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT07270991",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT04693091",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT05391997",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT00182013",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT06138860",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT07397260",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT00621660",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT07138560",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT06184360",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nct:NCT00166660",
+      "dst": "topic:ectogenesis",
+      "rel": "matched_query",
+      "attrs": {
+        "term": "EXTEND"
+      },
+      "source": "ClinicalTrials.gov",
+      "url": "",
+      "fetched_at": "2026-12-12T13:31:49+00:00"
+    },
+    {
+      "src": "nih:1K08HD120659-01A1",
+      "dst": "topic:ectogenesis",
+      "rel": "funds_research",
+      "attrs": {
+        "amount": 152388
+      },
+      "source": "NIH RePORTER",
+      "url": "",
+      "fetched_at": "2026-12-12T13:32:23+00:00"
+    },
+    {
+      "src": "org:nemours-children-s-hospital-delaware",
+      "dst": "nih:1K08HD120659-01A1",
+      "rel": "receives",
+      "attrs": {
+        "amount": 152388
+      },
+      "source": "NIH RePORTER",
+      "url": "",
+      "fetched_at": "2026-12-12T13:32:23+00:00"
+    },
+    {
+      "src": "nih:1R21HD113527-01A1",
+      "dst": "topic:ectogenesis",
+      "rel": "funds_research",
+      "attrs": {
+        "amount": 461780
+      },
+      "source": "NIH RePORTER",
+      "url": "",
+      "fetched_at": "2026-12-12T13:32:23+00:00"
+    },
+    {
+      "src": "org:university-of-california-san-francisco",
+      "dst": "nih:1R21HD113527-01A1",
+      "rel": "receives",
+      "attrs": {
+        "amount": 461780
+      },
+      "source": "NIH RePORTER",
+      "url": "",
+      "fetched_at": "2026-12-12T13:32:23+00:00"
+    }
+  ]
+}
