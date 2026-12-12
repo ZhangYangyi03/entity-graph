@@ -320,3 +320,57 @@ def issuer_evidence(graph, board: str = "脑机接口", limit: int = 30) -> dict
             "total_mcap_yi": rows["total_mcap_yi"], "rows": out,
             "note": "公告来自巨潮标题索引（原文 PDF 在节点 url 上），估值来自同花顺+腾讯快照；"
                     "字段为 None 表示该层没有给这条数据，不是 0"}
+
+# ------------------------------------------------------------------- culture media
+
+def medium_profile(graph, media_label: str, limit: int = 40) -> dict:
+    """One product: what is in it, and how unusual each value is against the field.
+
+    The reason this is a query and not a table lookup: a number like "glucose 2.56 mM"
+    only means something next to the 55 other products. So every value comes back with
+    the field's median and whether this product sits in the interquartile body or out on
+    a tail -- and a component the field is still arguing about is labelled as such.
+    """
+    from .media import component_profile, load_rows
+
+    rows = load_rows()
+    prof = {d["component"]: d for d in component_profile(rows)["components"]}
+    hit = None
+    for r in rows:
+        if media_label and media_label.lower() in r["media"].lower():
+            hit = r
+            break
+    if hit is None:
+        near = sorted({r["media"] for r in rows
+                       if media_label and media_label.split()[0].lower()[:4] in r["media"].lower()})
+        return {"error": "no product matches %r" % media_label,
+                "candidates": near[:8],
+                "population": len(rows)}
+    out = {"media": hit["media"], "supplement": hit["supplement"], "block": hit["block"],
+           "source": "Zagers et al. 2024, Suppl. Table S1", "values": []}
+    for c, v in hit["components"].items():
+        if v is None:
+            continue
+        d = prof.get(c, {})
+        q1, q3 = d.get("median"), d.get("iqr")
+        pos = "body"
+        if q1 is not None and q3 is not None:
+            lo = q1 - q3            # rough tails: outside median +/- IQR
+            hi = q1 + q3
+            if v < lo or v > hi:
+                pos = "tail"
+        out["values"].append({
+            "component": c, "value": round(v, 4), "unit": d.get("unit"),
+            "field_median": None if d.get("median") is None else round(d["median"], 4),
+            "field_verdict": d.get("verdict"), "position": pos,
+            "censored": c in hit["censored"]})
+    out["values"].sort(key=lambda d: (d["field_verdict"] != "free",
+                                      -(abs(d["value"] - (d["field_median"] or 0)))))
+    out["n_components"] = len(out["values"])
+    out["free_components"] = [d["component"] for d in out["values"]
+                              if d["field_verdict"] == "free"]
+    out["reading"] = ("values marked free are ones the field has not agreed on, so this "
+                      "product's choice there is a deliberate formulation decision; "
+                      "calibrate and sodium are locked by osmolarity")
+    out["values"] = out["values"][:limit]
+    return out
